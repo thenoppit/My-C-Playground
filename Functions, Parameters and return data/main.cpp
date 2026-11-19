@@ -16,7 +16,6 @@ void test(void)
     printf("test value = %d, is Odd = %d\n", test2, isOdd(test2));
 }
 
-
 void test3(void) 
 {
     double x1=3.0, y1=4.0;
@@ -35,16 +34,9 @@ void test3(void)
     return sqrt(x * x + y * y); 
 }
 
-
 int main(void) 
 {
     test();
     test3();
     return 0;
 }
-
-
-
-
-
-

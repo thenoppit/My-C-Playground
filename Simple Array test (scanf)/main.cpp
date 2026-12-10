@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(void)
+int main()
 {
     size_t count; 
     printf("Enter the number of elements in the array: ");
@@ -11,7 +11,7 @@ int main(void)
         return 1;
     }
 
-    int *numbers = malloc(count * sizeof(numbers[0]));
+    int *numbers = (int *)malloc(count * sizeof(numbers[0]));
     if (numbers == NULL) {
         printf("Memory allocation failed.\n");
         return 1;
@@ -31,8 +31,6 @@ int main(void)
     }
 
     printf("The sum of the array values is: %d\n", sum);
-
-
 
     return 0;
 }

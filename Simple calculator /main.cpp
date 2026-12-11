@@ -17,6 +17,6 @@ double sum3 = i * j;
 std::cout << sum3 << std::endl;
 
 double sum4 = i / j;
-std::cout << std::fixed << std::setprecision(2) << sum4 << std::endl;
+std::cout << std::fixed << std::setprecision(1) << sum4 << std::endl;
 }
 
